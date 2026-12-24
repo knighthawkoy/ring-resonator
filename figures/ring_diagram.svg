@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="760" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+  </defs>
+  <!-- ring -->
+  <circle cx="380" cy="150" r="95" fill="none" stroke="#a78bfa" stroke-width="14"/>
+  <path d="M 460 99 A 95 95 0 0 0 300 99" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#a)" transform="translate(0,-12)" opacity="0.9"/>
+  <text x="380" y="24" text-anchor="middle" font-size="15" fill="#4c1d95">at resonance, light builds up and circulates in the ring</text>
+  <!-- bus waveguide -->
+  <rect x="40" y="262" width="680" height="14" rx="3" fill="#c4b5fd"/>
+  <line x1="60" y1="305" x2="200" y2="305" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="60" y="330" font-size="15" fill="#111">light in</text>
+  <line x1="560" y1="305" x2="700" y2="305" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="700" y="330" font-size="15" fill="#111" text-anchor="end">light out (through port)</text>
+  <!-- gap label -->
+  <text x="380" y="300" text-anchor="middle" font-size="13" fill="#555">small gap: some light couples into the ring</text>
+  <text x="380" y="155" text-anchor="middle" font-size="15" fill="#111">ring, radius R</text>
+  <text x="380" y="175" text-anchor="middle" font-size="13" fill="#555">silicon nitride waveguide</text>
+</svg>
