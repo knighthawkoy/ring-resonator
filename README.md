@@ -58,3 +58,7 @@ To try different designs, change the settings at the top of `src/ring_780nm.py`:
 | `notebooks/` | Jupyter notebooks (starting with a double-slit warm-up) |
 | `figures/` | Plots and diagrams |
 | `data/` | Measurement data, once I have it (large files aren't committed) |
+
+## How I built this
+
+I used AI coding tools to help write the code. I chose the ring's design values, decided what the model needed to show, and checked its results against the theory by hand.
