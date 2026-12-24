@@ -6,7 +6,7 @@
 
 This is where I model a tiny ring of silicon nitride that traps light. Rings like this are a building block of photonic chips: they can filter colors of light, sense small changes, and even create pairs of photons for quantum experiments. I'm designing mine for **780 nm** light, which sits right next to a rubidium atom line that's often used in quantum and timing work.
 
-## The idea in plain words
+## How it works
 
 Light travels down a straight waveguide on the chip. A ring sits just beside it, with a very small gap in between, so some light leaks across into the ring.
 
